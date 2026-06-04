@@ -53,6 +53,8 @@ Replace assets in `public/assets/`:
 
 ## Deployment
 
+Live site: https://client-portfolio-two-pink.vercel.app/
+
 ### Vercel / Netlify
 
 1. Push to GitHub
